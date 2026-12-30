@@ -19,14 +19,13 @@ The projects listed below are either part of my university studies or are person
 
 ## 🔧 Tech Stack & Interests
 
-- **Languages**: C#, JavaScript, Kotlin, C++, HTML/CSS
+- **Languages I've met:** C#, JavaScript, Kotlin, C, C++, HTML/CSS, Java, MATLAB/Octave, Python (and Fortran, but no thank you)
 - **Frameworks**: .NET (WPF, Avalonia), React, Kotlin Multiplatform
 - **Interests**: Audio Signal Processing (DSP), Hardware exploration, 3D printing, UX/UI Design
 
 ## 📫 Let's Connect
 
-- **Blog**: [My Blog](https://example.com) (Replace with your actual blog link if applicable)
-- **Twitter/X**: [@YourHandle] (Replace with your handle)
+- **Blog**: [My Blog] - to lazy to have one
 
 ---
 *Feel free to reach out if you'd like to chat about hardware, modeling, or just share a project you're excited about!*
